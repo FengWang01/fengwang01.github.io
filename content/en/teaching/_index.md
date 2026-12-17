@@ -8,6 +8,9 @@ subtitle: When you touch these trees, you have such a sense of the passage of ti
   School of Earth, Environment, and Sustainability, University of Iowa, Spring 2026
 
 ## Guest Lectures
+**BIOL 519 Foresty Ecology**  
+  School of Life Sciences and Sustainability, Virginia Commonwealth University, Fall 2026
+
 **SEES5010 SEES Foundations**  
   School of Earth, Environment, and Sustainability, University of Iowa, Spring 2026
 
