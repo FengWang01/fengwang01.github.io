@@ -15,4 +15,4 @@ weight: 10
 
 ---
 
-Feng is a dendrochronologist.
+As a dendrochronologist, I use various approaches to study long-term climate variability inferred from tree rings and the interactions between climate and tree growth. Understanding past climate and its drivers is among my favorite topics, but I am also increasingly interested in the processes driving tree growth and how trees respond to changing environmental conditions. In my current projects, I mainly use dendrometer data to study how trees respond to extreme precipitation across the United States.
