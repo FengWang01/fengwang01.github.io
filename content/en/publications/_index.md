@@ -5,6 +5,30 @@ subtitle: When you touch these trees, you have such a sense of the passage of ti
 note: "*: Corresponding author"
 
 pubs_list:
+  - title: "Stability, not just crisis: a long-term view of climate and society"
+    authors: "Lin, G., Yang, B.*, Qin, C., __Wang, F.__, Zhang, P., Ljungqvist, F.C., Schneider, L., Trouet, V., Stenseth, N.C."
+    journal: "Science Bulletin, 2026."
+    year: 2026
+    links:
+      #- name: PDF(arXiv)
+      #  url: https://arxiv.org/abs/2210.04477
+      - name: DOI
+        url: https://doi.org/10.1016/j.scib.2026.12.004
+      #- name: Code
+      #  url: https://github.com/983632847/HiCo
+
+  - title: "Pervasive threshold effects on tree radial growth in response to precipitation extremes across varying aridity gradients"
+    authors: "Zhou, B., Yang, B.*, __Wang, F.__, Qin, C., Niu, L., Liu, X., Zhang, Q., Gao, J., Zeng, Q., He, M., Sergio, R., Bräuning, A."
+    journal: "Agricultural and Forest Meteorology, 2026."
+    year: 2026
+    links:
+      #- name: PDF(arXiv)
+      #  url: https://arxiv.org/abs/2210.04477
+      - name: DOI
+        url: https://doi.org/10.1016/j.agrformet.2026.111445
+      #- name: Code
+      #  url: https://github.com/983632847/HiCo
+      
   - title: "Evaluation of daily gridded climate products using in situ FLUXNET data and tree growth modeling"
     authors: "__Wang, F.*__, Wise, E.K., Anchukaitis, K.J., Chang, Q., Dannenberg, M.P."
     journal: "Environmental Research Letters, 2026."
